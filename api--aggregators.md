@@ -1,5 +1,5 @@
 ### /api/aggregators
-[http://opentsdb.net/docs/build/html/api_http/aggregators.html](http://opentsdb.net)
+[/api/aggregators](http://opentsdb.net/docs/build/html/api_http/aggregators.html)
 ---
 #### C# Code
 ```C#
