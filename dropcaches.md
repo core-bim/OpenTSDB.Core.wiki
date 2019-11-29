@@ -3,6 +3,8 @@ This endpoint purges the in-memory data cached in OpenTSDB. This includes all UI
 
 ### C# Code
 ```C#
+    ApiUrlConfig.ChangeBaseUrl("http://192.168.1.22:4242/");
+    ApiClient apiClient = new ApiClient();
     var result = await apiClient.GetAsync<dynamic>("api/dropcaches");
     Console.WriteLine(result);
 ```
