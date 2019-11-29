@@ -18,6 +18,7 @@ When using HTTP for puts, you may need to enable support for chunks if your HTTP
 class Test {
  public async void Run()
         {
+            OpenTsdbClient apiClient=new OpenTsdbClient();
             var list = new List<DataPoint<float>>();
             DataPoint<float> dataPoint = new DataPoint<float>();
             dataPoint.Metric = "bridge";
