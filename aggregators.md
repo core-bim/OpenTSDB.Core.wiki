@@ -2,6 +2,8 @@ This endpoint simply lists the names of implemented aggregation functions used i
 http://opentsdb.net/docs/build/html/api_http/aggregators.html
 ### C# Code
 ```C#
+ ApiUrlConfig.ChangeBaseUrl("http://192.168.1.22:4242/");
+ ApiClient apiClient = new ApiClient();
  var result = await apiClient.GetAsync<dynamic>("/api/aggregators");
  Console.WriteLine(result);
 ```
