@@ -3,6 +3,19 @@
 When using HTTP for puts, you may need to enable support for chunks if your HTTP client automatically breaks large requests into smaller packets. For example, CURL will break up messages larger than 2 or 3 data points and by default, OpenTSDB disables chunk support. Enable it by setting tsd.http.request.enable_chunked to true in the config file.
 ### C# Code 
 ```C#
+
+  class Program {
+          static void Main(string[] args)
+          {
+            Console.WriteLine("Init Api Url");
+            ApiUrlConfig.ChangeBaseUrl("http://192.168.1.22:4242/");
+            Test test = new Test();
+            test.Run();
+            Console.ReadKey();
+         }
+    }
+
+class Test {
  public async void Run()
         {
             var list = new List<DataPoint<float>>();
@@ -23,4 +36,11 @@ When using HTTP for puts, you may need to enable support for chunks if your HTTP
             System.DateTime startTime =  TimeZoneInfo.ConvertTimeToUtc(new System.DateTime(1970, 1, 1));
             return (int)(time - startTime).TotalSeconds;
         }
+ }
 ```
+
+### Result
+{
+"success":1,
+"failed":0
+}
