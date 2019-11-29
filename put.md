@@ -30,6 +30,9 @@ class Test {
 
             var result = await apiClient.PostAsync<dynamic>("api/put?summary", list);
             Console.WriteLine(result);
+
+            var result2 = await apiClient.PostAsync<dynamic>("/api/put/?details&sync&sync_timeout=60000", list);
+            Console.WriteLine(result2);
         }
 
         public static int ConvertDateTimeInt(System.DateTime time)
