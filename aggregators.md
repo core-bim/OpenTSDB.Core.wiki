@@ -10,6 +10,7 @@ http://opentsdb.net/docs/build/html/api_http/aggregators.html
 
 
 ### Result
+```
 [
   "mult",
   "p90",
@@ -47,3 +48,4 @@ http://opentsdb.net/docs/build/html/api_http/aggregators.html
   "ep999r3",
   "first"
 ]
+```
