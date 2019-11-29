@@ -1,14 +1,17 @@
 Welcome to the OpenTSDB.Core wiki!
-# Create your App
+### Create your App
 ```C#
 dotnet new console -o myApp
 cd myApp
-
+```
 The dotnet command creates a new application of type console for you. The -o parameter creates a directory named myApp where your app is stored, and populates it with the required files. The cd myApp command puts you into the newly created app directory.
 #
-# Nuget
-Install-Package OpenTSDB.Core 
-
+### Nuget
+`dotnet add package OpenTSDB.Core --version 0.2.0`
+` dotnet build`
+#
+### C# Code
+```C# 
 class Program {
           static void Main(string[] args)
           {
@@ -40,3 +43,4 @@ class Test {
             return (int)(time - startTime).TotalSeconds;
         }
     }
+```
