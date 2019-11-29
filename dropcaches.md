@@ -9,7 +9,7 @@ This endpoint purges the in-memory data cached in OpenTSDB. This includes all UI
     Console.WriteLine(result);
 ```
 ### Result 
-`{
-  "message": "Caches dropped",
-  "status": "200"
-}`
+```json{
+  ``"message": "Caches dropped",``
+  ``"status": "200"``
+}```
