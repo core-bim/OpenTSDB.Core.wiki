@@ -10,6 +10,6 @@ This endpoint purges the in-memory data cached in OpenTSDB. This includes all UI
 ```
 ### Result 
 ```json{
-  ``"message": "Caches dropped",``
-  ``"status": "200"``
+ "message": "Caches dropped",
+  "status": "200"
 }```
