@@ -19,4 +19,4 @@ This endpoint returns information about the running configuration of the TSD. It
   "tsd.core.connections.limit": "0",
   "tsd.core.enable_api": "true",
   "tsd.core.enable_ui": "true"
-} ```
+} 
