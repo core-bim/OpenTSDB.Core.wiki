@@ -1,5 +1,5 @@
+[/api/config](http://opentsdb.net/docs/build/html/api_http/config/index.html)  
 This endpoint returns information about the running configuration of the TSD. It is read only and cannot be used to set configuration options.
-[http://opentsdb.net/docs/build/html/api_http/config/index.html](http://opentsdb.net/docs/build/html/api_http/config/index.html)
 ### C# Code
 ```C# 
    ApiUrlConfig.ChangeBaseUrl("http://192.168.1.22:4242/");
