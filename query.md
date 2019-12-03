@@ -1,6 +1,5 @@
-### /api/query
-http://opentsdb.net/docs/build/html/api_http/index.html
-#
+[/api/query](http://opentsdb.net/docs/build/html/api_http/index.html)  
+Probably the most useful endpoint in the API, /api/query enables extracting data from the storage system in various formats determined by the serializer selected. Queries can be submitted via the 1.0 query string format or body content.
 ### C# Code
 ```C#  
  OpenTsdbClient apiClient = new OpenTsdbClient();
