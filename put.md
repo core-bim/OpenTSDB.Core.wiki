@@ -29,7 +29,8 @@ class Test {
     list.Add(dataPoint);
     var result = await apiClient.PostAsync<dynamic>("api/put?summary", list);
     Console.WriteLine(result);
-    var result2 = await apiClient.PostAsync<dynamic>("/api/put/?details&sync&sync_timeout=60000", list);
+    var result2 = await apiClient.PostAsync<dynamic>
+                 ("/api/put/?details&sync&sync_timeout=60000", list);
     Console.WriteLine(result2);
   }
 
