@@ -44,3 +44,21 @@ class Test {
         }
     }
 ```
+#
+### HTTP API
+/s
+/api/aggregators
+/api/annotation
+/api/config
+/api/dropcaches
+/api/put
+/api/rollup
+/api/histogram
+/api/query
+/api/search
+/api/serializers
+/api/stats
+/api/suggest
+/api/tree
+/api/uid
+/api/version
