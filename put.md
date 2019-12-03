@@ -33,11 +33,11 @@ class Test {
     Console.WriteLine(result2);
   }
 
-  public static int ConvertDateTimeInt(System.DateTime time)
+ public static int ConvertDateTimeInt(System.DateTime time)
  {
-   System.DateTime startTime =  TimeZoneInfo.ConvertTimeToUtc(new System.DateTime(1970, 1, 1));
+   System.DateTime startTime =new DateTime(1970, 1, 1);
    return (int)(time - startTime).TotalSeconds;
- }
+  }
  }
 ```
 
