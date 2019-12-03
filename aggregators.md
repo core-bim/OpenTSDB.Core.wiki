@@ -1,6 +1,5 @@
-[/api/aggregators](http://opentsdb.net/docs/build/html/api_http/aggregators.html)
-This endpoint simply lists the names of implemented aggregation functions used in timeseries queries.
-
+[/api/aggregators](http://opentsdb.net/docs/build/html/api_http/aggregators.html)  
+This endpoint simply lists the names of implemented aggregation functions used in timeseries queries.  
 ### C# Code
 ```C#
  ApiUrlConfig.ChangeBaseUrl("http://192.168.1.22:4242/");
