@@ -46,7 +46,7 @@ class Test {
 ```
 #
 ### HTTP API
-[/s](https://github.com/core-bim/OpenTSDB.Core/wiki)  
+[/s](https://github.com/core-bim/OpenTSDB.Core/wiki/s)  
 [/api/aggregators](https://github.com/core-bim/OpenTSDB.Core/wiki/aggregators)  
 [/api/annotation](https://github.com/core-bim/OpenTSDB.Core/wiki/annotation)  
 [/api/config](https://github.com/core-bim/OpenTSDB.Core/wiki/config)  
